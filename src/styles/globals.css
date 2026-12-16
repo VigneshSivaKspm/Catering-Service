@@ -1,0 +1,98 @@
+:root {
+  --heritage-green: #244b37;
+  --deep-banana-leaf: #163628;
+  --forest-banquet: #10271f;
+  --antique-brass: #b89558;
+  --deep-brass: #80602b;
+  --celebration-saffron: #d58a36;
+  --deep-saffron: #9a551c;
+  --silk-ivory: #fff9ed;
+  --invitation-cream: #f5ebd8;
+  --pure-white: #ffffff;
+  --pale-banana-leaf: #e7efdd;
+  --muted-marigold: #e8bc73;
+  --festive-maroon: #8a3e42;
+  --deep-maroon: #63272d;
+  --rose-silk: #f3e3df;
+  --charcoal-olive: #29322b;
+  --muted-earth: #6b6b5e;
+  --natural-border: #ded5c2;
+  --vegetarian-green: #267345;
+  --non-vegetarian-brown: #99443c;
+
+  --font-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-tamil-serif: 'Noto Serif Tamil', Georgia, serif;
+  --font-tamil-sans: 'Noto Sans Tamil', sans-serif;
+
+  --container-max: 1380px;
+  --page-max: 1920px;
+  --shadow-warm: 0 14px 38px -12px rgba(22, 54, 40, 0.14);
+  --shadow-card: 0 10px 28px -10px rgba(41, 50, 43, 0.1);
+}
+
+html {
+  font-family: var(--font-body);
+  background-color: var(--silk-ivory);
+  color: var(--charcoal-olive);
+  scroll-padding-top: 96px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--silk-ivory);
+  color: var(--charcoal-olive);
+  overflow-x: clip;
+  line-height: 1.65;
+}
+
+.page-shell {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  overflow-x: clip;
+}
+
+.content-container {
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(20px, 4.5vw, 76px);
+  padding-right: clamp(20px, 4.5vw, 76px);
+}
+
+.section-pad {
+  padding-top: clamp(64px, 7.5vw, 128px);
+  padding-bottom: clamp(64px, 7.5vw, 128px);
+}
+
+.section-pad-compact {
+  padding-top: clamp(48px, 5.5vw, 96px);
+  padding-bottom: clamp(48px, 5.5vw, 96px);
+}
+
+.skip-to-content {
+  position: fixed;
+  left: 16px;
+  top: -120px;
+  z-index: 100;
+  background: var(--heritage-green);
+  color: var(--silk-ivory);
+  padding: 12px 20px;
+  border: 2px solid var(--antique-brass);
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-to-content:focus {
+  top: 16px;
+  outline: 3px solid var(--celebration-saffron);
+  outline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--deep-brass);
+  outline-offset: 3px;
+}

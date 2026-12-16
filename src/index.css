@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "./styles/globals.css";
+@import "./styles/heritage-editorial.css";
+@import "./styles/invitation-layouts.css";
+@import "./styles/developer-credit.css";

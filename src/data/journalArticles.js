@@ -1,0 +1,138 @@
+export const JOURNAL_ARTICLES = [
+  {
+    id: 'art-wedding-menu',
+    number: '01',
+    category: 'Wedding Planning',
+    title: 'Planning a Traditional South Indian Wedding Menu',
+    excerpt:
+      'Discuss the different meal sessions, regional favourites and family preferences that may influence wedding menu planning.',
+    featured: true,
+    image: '/assets/images/weddings/wedding-feast.jpg',
+    alt: 'Traditional South Indian wedding feast presentation',
+    body: [
+      'A South Indian wedding celebration unfolds across several meaningful gatherings rather than a single meal. Families often coordinate welcome refreshments, an early morning wedding breakfast, a celebratory midday lunch, afternoon snacks, and an evening reception dinner, each carrying its own culinary rhythm.',
+      'Morning breakfast spreads commonly revolve around warm, comforting favourites such as idli, ghee pongal, crisp medu vada, dosas, and freshly brewed filter coffee. These dishes welcome arriving relatives and set an unhurried tone before auspicious ceremony hours.',
+      'For the midday meal, many Tamil Nadu families lean toward traditional banana-leaf dining built around steamed rice, paruppu, ghee, sambar, rasam, seasonal vegetable preparations like aviyal and kootu, crisp appalam, and celebratory payasam. Regional customs vary between Kongu, Madurai, Thanjavur, and Chennai households, making family consultation essential.',
+      'When exploring catering menus with a real provider, hosts typically review estimated guest counts per session, spice balance for elders and children, serving sequence expectations, and clear dietary communication. This article serves as general educational and demonstration content.',
+    ],
+  },
+  {
+    id: 'art-banana-leaf',
+    number: '02',
+    category: 'Culinary Heritage',
+    title: 'Banana-Leaf Dining and Its Cultural Significance',
+    excerpt:
+      'Explore the role of banana-leaf dining in selected South Indian traditions while recognising regional variation.',
+    featured: false,
+    image: '/assets/images/banana-leaf-feasts/sadhya-leaf.jpg',
+    alt: 'Overhead banana-leaf celebration meal',
+    body: [
+      'Across South India, dining upon a fresh green plantain leaf transforms a celebratory meal into an unmistakable cultural ritual. When warm steamed rice, ghee, and spiced sambar meet the natural leaf surface, subtle botanical aromas rise gently alongside the meal.',
+      'Traditional seated service encourages generosity and shared pace. Servers move rhythmically down rows of guests, replenishing accompaniments such as poriyal, kootu, aviyal, crisp appalam, and warm payasam without rushing conversation.',
+      'Importantly, leaf placement and serving order vary noticeably across regions, communities, and individual family customs. While many conventions place pickles and vegetable sides along the upper half and rice toward the centre, no single chart represents every household tradition.',
+      'Hosts planning traditional seated meals generally coordinate dining hall table widths, seating turnover batches, and leaf clearing logistics well ahead of the event. All cultural notes presented here are general educational and demonstration reflections.',
+    ],
+  },
+  {
+    id: 'art-buffet-vs-traditional',
+    number: '03',
+    category: 'Service Formats',
+    title: 'Buffet or Traditional Service?',
+    excerpt:
+      'Explain the general differences between buffet service and traditional served meals.',
+    featured: false,
+    image: '/assets/images/buffet/classic-buffet.jpg',
+    alt: 'Structured celebration buffet dining line',
+    body: [
+      'Choosing between seated traditional service and a contemporary buffet shapes both the visual atmosphere of an event and how guests mingle throughout the dining hours.',
+      'Traditional banana-leaf or plated seated dining works gracefully when families wish to honour ceremonial sequence and ensure older guests remain comfortably seated while courses arrive at the table. It benefits from well-organised dining halls and clear batch schedules.',
+      'Buffet arrangements, by contrast, invite guests to dine at their own pace and explore multi-cuisine variety—from Indian breads and aromatic biryanis to Indo-Chinese selections, salads, and dessert stations. Double-sided buffet islands and thoughtful spacing help reduce waiting lines.',
+      'Many large Tamil Nadu weddings combine both worlds: seated banana-leaf dining for the auspicious morning lunch, followed by an open reception buffet with interactive live counters in the evening. Actual suitability always depends on guest count and venue layout.',
+    ],
+  },
+  {
+    id: 'art-reception-buffet',
+    number: '04',
+    category: 'Reception Design',
+    title: 'Creating a Memorable Wedding Reception Buffet',
+    excerpt:
+      'Discuss menu variety, visual presentation and guest preferences.',
+    featured: false,
+    image: '/assets/images/receptions/reception-buffet.jpg',
+    alt: 'Evening wedding reception buffet lighting and table setup',
+    body: [
+      'An evening wedding reception often brings together guests of varied generations and culinary tastes. A thoughtfully balanced buffet pairs comforting regional classics with contemporary Indian, Asian-inspired, and dessert selections.',
+      'Visual presentation sets the first impression before a guest lifts a plate. Clean ivory linen, hammered brass chafing vessels, warm lighting, fresh floral borders, and clearly legible menu cards turn serving tables into welcoming focal points.',
+      'Practical balance matters equally: pairing rich gravies with lighter breads, offering crisp vegetarian and non-vegetarian starters in clearly separated wings, and positioning refreshing non-alcoholic beverages near arrival zones keeps the evening flowing smoothly.',
+      'Before finalising reception plans with a real catering provider, organisers typically confirm table dimensions, power supply for warmers, and clear dietary markers for every counter. Presented as general demonstration guidance.',
+    ],
+  },
+  {
+    id: 'art-choosing-caterer',
+    number: '05',
+    category: 'Event Checklist',
+    title: 'What to Discuss Before Choosing a Caterer',
+    excerpt:
+      'Explain the importance of confirming guest count, actual pricing, food safety arrangements, venue requirements and written terms.',
+    featured: false,
+    image: '/assets/images/hospitality/event-serving-team.jpg',
+    alt: 'Organised hospitality team arranging banquet vessels',
+    body: [
+      'Selecting an event caterer involves far more than choosing a favourite dish list. Clear early conversations help families and corporate organisers avoid unexpected logistical surprises closer to the celebration date.',
+      'Important discussion points include realistic guest-count ranges across individual meal sessions, transparent per-person rates versus additional charges for serving staff, equipment, furniture, transport distance, and applicable taxes.',
+      'Equally critical are food safety and dietary verification: confirming ingredient lists, allergen cross-contact awareness, temperature-controlled transport, clean serving environments, and venue kitchen or pantry rules.',
+      'Finally, prudent event planners request written agreements detailing exact menu items, service timings, clearing responsibilities, and cancellation terms directly with a verified provider. This article is general educational demonstration content.',
+    ],
+  },
+  {
+    id: 'art-live-counters',
+    number: '06',
+    category: 'Food Theatre',
+    title: 'Live Food Counters for Celebrations',
+    excerpt:
+      'Explore the visual and culinary appeal of food station concepts and the importance of venue suitability.',
+    featured: false,
+    image: '/assets/images/live-counters/live-chaat.jpg',
+    alt: 'Vibrant Indian live food counter presentation',
+    body: [
+      'Live food counter concepts introduce colour, aroma, and warmth to evening receptions, engagements, and birthday celebrations. Stations such as mini dosa, appam, chaat, pav bhaji, pasta, jalebi, and ice cream sundaes invite guests to enjoy freshly assembled favourites.',
+      'From a hospitality perspective, live counters also spread guest movement thoughtfully across the venue, preventing crowding at a single main buffet line.',
+      'However, every live counter depends heavily on real-world venue suitability. Organisers and providers must check ventilation, safe electrical or gas clearances under venue regulations, sheltered canopies for outdoor lawns, and ample queue space.',
+      'Dietary clarity remains vital at multi-variant stations like pasta or tandoor counters, where separate preparation surfaces and utensils should be verified directly with a real catering team.',
+    ],
+  },
+  {
+    id: 'art-corporate-catering',
+    number: '07',
+    category: 'Corporate Hospitality',
+    title: 'Catering for Corporate Events',
+    excerpt:
+      'Discuss professional schedules, meal formats and the importance of clear catering arrangements.',
+    featured: false,
+    image: '/assets/images/corporate/corporate-buffet.jpg',
+    alt: 'Modern corporate conference buffet table',
+    body: [
+      'Corporate conferences, executive meetings, and annual employee gatherings operate on disciplined schedules where dining must feel effortless, punctual, and well organised.',
+      'Unlike multi-hour wedding feasts, corporate catering focuses on crisp transitions: mid-morning coffee and snack breaks that refresh delegates within tight intervals, balanced corporate lunches that avoid overly heavy afternoon fatigue, or neat individually packed meal boxes for workshops.',
+      'Visual restraint also matters—clean architectural lines, uncluttered linen, clear vegetarian/non-vegetarian/allergen signage, and attentive replenishment keep the dining area aligned with professional hospitality standards.',
+      'Organisers typically verify venue loading access, exact headcounts ahead of conference dates, and beverage replenishment timings directly with their chosen catering partner.',
+    ],
+  },
+  {
+    id: 'art-dietary-preferences',
+    number: '08',
+    category: 'Dietary Awareness',
+    title: 'Thoughtful Catering for Different Dietary Preferences',
+    excerpt:
+      'Discuss ingredient verification, dietary communication and the importance of cross-contact awareness.',
+    featured: false,
+    image: '/assets/images/ingredients/spices-ingredients.jpg',
+    alt: 'Fresh spices, herbs, and culinary ingredients in brass bowls',
+    body: [
+      'Modern celebrations bring together guests with diverse dietary needs—including strict vegetarians, guests avoiding eggs, individuals observing specific religious food customs, and guests managing food allergies.',
+      'Clear menu communication starts with honest recipe transparency. Hidden ingredients such as dairy ghee, cashew pastes used to thicken gravies, wheat-based binders, soy sauces, or egg-brushed pastries can easily be overlooked without clear dish notes.',
+      'Even when a dish contains no direct allergen ingredients, shared preparation surfaces, frying oils, or serving spoons can introduce cross-contact. Demonstration menus cannot guarantee allergen-free or dedicated vegetarian-kitchen compliance.',
+      'Before food is served or consumed at any real gathering, hosts and guests with allergies or strict dietary requirements should confirm actual ingredients and kitchen protocols directly with a real catering provider.',
+    ],
+  },
+];

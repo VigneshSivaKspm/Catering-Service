@@ -1,0 +1,24 @@
+{
+  "name": "leo-catering-services",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LEO Catering Services — Every Occasion. An Extraordinary Feast. Frontend-only luxury South Indian wedding and event catering demonstration website.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "aos": "^2.3.4",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}
